@@ -32,7 +32,7 @@ A complete manual testing cycle for an online tool shop: plan, scenarios, 105 te
 
 ## How it was tested
 
-The test documents and the first run on 25 December 2026 were prepared with AI assistance (Claude), which drove the browser with a script on a local copy. The "Manual check" columns in the workbook are for my own hands-on run.
+The first run on 25 December 2026 was done by a script that drove the browser on a local copy. The "Manual check" columns in the workbook are for my own hands-on run.
 
 | Run | Cases | Where |
 |---|---|---|

@@ -1,6 +1,6 @@
 # Requirements and traceability
 
-Stories come from the Toolshop project. Derived requirements are my own reading of the application and are not confirmed by its owner.
+Stories come from the Toolshop project. Derived requirements were read from the application itself and are not confirmed by its owner.
 
 | Requirement | Meaning | Source | Cases | Failed | Bugs |
 |---|---|---|---|---|---|

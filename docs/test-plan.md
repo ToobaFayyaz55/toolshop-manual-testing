@@ -21,7 +21,7 @@ Check whether the Toolshop web shop meets its user stories and is safe to releas
 
 ## Test basis
 
-Six user stories and one improvement issue from the project (US3370, US6120, US3411, US3424, US6100, US3206, ISSUE-1200). Areas without a story use derived requirements (DR-01 to DR-15), which are my reading of the page labels and messages. Both are listed in [traceability.md](traceability.md).
+Six user stories and one improvement issue from the project (US3370, US6120, US3411, US3424, US6100, US3206, ISSUE-1200). Areas without a story use derived requirements (DR-01 to DR-15), which were read from the page labels and messages. Both are listed in [traceability.md](traceability.md).
 
 ## Approach
 
