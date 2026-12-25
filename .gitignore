@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local output
+node_modules/
+newman/
+*.log
+~$*
+.DS_Store
+Thumbs.db
